@@ -1,0 +1,6 @@
+{
+  "name": "The Tiebreaker",
+  "description": "An advanced, AI-powered Decision Intelligence System designed to help you analyze alternatives, evaluate risks, minimize regret, and make higher-quality decisions through structured cognitive frameworks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
